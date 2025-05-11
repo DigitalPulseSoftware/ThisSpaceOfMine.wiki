@@ -50,6 +50,9 @@ Api = {
 }
 ```
 4. Start the server using either the generated project or xmake (`xmake run TSOMServer`).
+5. Start the game using either the generated project or xmake (`xmake run TSOMGame`).
+6. Simply play from the game, you should get a developer token which will automatically redirect you to your localhost server.
+7. Profit.
 
 ### How to get a standalone game/server executable (with all DLL included).
 
