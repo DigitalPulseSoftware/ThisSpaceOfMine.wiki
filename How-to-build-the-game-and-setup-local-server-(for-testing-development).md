@@ -22,7 +22,7 @@ If you only want to make client changes you're done, but if you need to setup a 
 
 This Space of Mine was designed with multiple servers and storage solution in mind. However this can be a burden when you simply want to test a server change or develop for the game without needing to setup your [own API instance](https://github.com/DigitalPulseSoftware/ThisAPIOfMine).
 
-The current dev branch has a solution for this (note: the current released version, 0.8.2 doesn't have support for that) : **developer tokens**.
+The current dev branch has a solution for this: **developer tokens**.
 
 ## What are developer tokens?
 
